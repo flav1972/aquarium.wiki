@@ -8,6 +8,7 @@ Here is some tech documentation about the sensos I used:
 Also 1 Gallon [Fluid, US] = 3.7854118 Liters => so just some mathematics to do and change 612.2 in the file:  https://github.com/flav1972/aquarium/blob/master/flow.ino
 
 2. On the LCD Display, after the Temp Display, and between the flow there is a “0”. Example: 32.5C 0 000L/H. What does that 0 signify?
+
 0 turns to 1 when Heat is turned on
 
 3. Through the menu structure, the 4th option is to perform a Temp Setup. A few questions on this menu area: a. What is the purpose for this area once you enter the settings? b. Is Tresh supposed to signify Threshold? c. What is Swi?
