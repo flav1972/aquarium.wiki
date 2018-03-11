@@ -13,7 +13,15 @@ Once again, thank you for your assistance and time…
 
 My calculation is:
 `  // Calc = (NbTopsFan * 60 / 5.5);    // POW110D3B: (Pulse frequency x 60) / 5.5Q, = flow rate in L/hour 
+
   Calc = 612.2 * NbTopsFan/duration;  // YF-S401: F = 98 * Q in L/min converted to L/h 
+
                                       //      => 60 * tops/(98*millis/1000) = Q in L/h 
+
 //      => Q(in L/h) =  612.2 * tops/millis`
 
+The G3/4 Water Flow
+Says :  Calc = (NbTopsFan * 60 / 5.5); //(Pulse frequency x 60) / 5.5Q, = flow rate to get liters per hour for 1 second mesurement (duration = 1s = 1000ms).
+
+
+The G1/2 Water Flow
