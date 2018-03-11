@@ -57,6 +57,10 @@ Q = 3600/22258 * ticks per second
 Q = 3600/22258*1000 * ticks per millisecond
 Q (in gallons/hour) = 161.7 * ticks / duration (in ms)
 
+##G3/4
 
+Datasheet says : Pulse frequency (Hz) in Horizontal Test= 5.5Q,
+F [ticks/s] = 5.5 Q [l/min]
+Q [l/min] = F[ticks/s] / 5.5
 
 
