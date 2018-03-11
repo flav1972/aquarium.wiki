@@ -2,8 +2,9 @@ Answers to some questons I received
  1. The Flow Meter, I purchased a DIGITEN G3/4" Water Flow Hall Sensor Switch Flow Meter Flowmeter Counter 1-60L/min (Purchased on AMAZON). The specifications are: Frequency: F=5.5 * Q (L / Min), error:2% voltage :3.5-24VDC, current cannot exceed 10mA, 330 pulses/liter, F=onstant * units of flow (L / min) * time (seconds). Flow range:1-60L/min. Maximum current:15 mA(DC 5V). I reviewed the algorithm under your “Flow” programming and I was hoping you could help me with two things: a. Ensure that the algorithm is aligned with the Flow Hall Sensor that I purchased. b. Attempt to change the unit of measure from L/H to Gal/H.
 
 Here is some tech documentation about the sensos I used: 
-* https://www.seeedstudio.com/G1%26amp%3B2%26quot%3B-Water-Flow-Sensor-p-635.html (my version)
+* https://www.seeedstudio.com/G1%26amp%3B2%26quot%3B-Water-Flow-Sensor-p-635.html
 * http://wiki.seeed.cc/G3-4_Water_Flow_sensor/ (same as yours)
+* http://wiki.seeed.cc/G1-8_Water_Flow_Sensor/
 
 Also 1 Gallon [Fluid, US] = 3.7854118 Liters => so just some mathematics to do and change 612.2 in the file:  https://github.com/flav1972/aquarium/blob/master/flow.ino
 
