@@ -20,12 +20,26 @@ My calculation is:
 
 //      => Q(in L/h) =  612.2 * tops/millis`
 
-The G3/4 Water Flow
+### The G3/4 Water Flow
 Says :  Calc = (NbTopsFan * 60 / 5.5); //(Pulse frequency x 60) / 5.5Q, = flow rate to get liters per minute for 1 second mesurement (duration = 1s = 1000ms). one of the comments of https://www.seeed.cc/topic_detail.html?id=575 says the code is wrong. to get L/h need to multiply by 3600 => 
 
 
 The G1/2 Water Flow
 
-YF-S401 says F (frequency) = 98 * Q (flow in L/min)
+### YF-S401
+doc says F (frequency) = 98 * Q (flow in L/min)
+
              Q = F/98 = ticks / sec / 98 = 1000 * ticks / ms / 98 for flow in L/min
-             Q = 60 * 1000 / 98 * ticks / ms = 612.2 * ticks / duration
+
+             Q = 60 * 1000 / 98 * ticks / ms = 612.2 * ticks / duration (duration in ms, Q in l/h)
+
+now lets put this in gallons / hour
+
+1 US gallon = 3,78541 liters
+
+So 1 liter = 1/3,78541 = 0,264 gallons
+
+Q in gallons / hours = 0,264 Q in liters / hour
+
+Q = 612.2/3,78541 * ticks /duration = 161,7 * ticks / duration (in gallons / hour)
+
