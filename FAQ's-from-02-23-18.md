@@ -20,11 +20,8 @@ My calculation is:
 
 //      => Q(in L/h) =  612.2 * tops/millis`
 
-### The G3/4 Water Flow
-Says :  Calc = (NbTopsFan * 60 / 5.5); //(Pulse frequency x 60) / 5.5Q, = flow rate to get liters per minute for 1 second mesurement (duration = 1s = 1000ms). one of the comments of https://www.seeed.cc/topic_detail.html?id=575 says the code is wrong. to get L/h need to multiply by 3600 => 
 
-
-The G1/2 Water Flow
+## The G1/8 Water Flow
 
 ### YF-S401
 doc says F (frequency) = 98 * Q (flow in L/min)
@@ -59,6 +56,7 @@ Q (in gallons/hour) = 161.7 * ticks / duration (in ms)
 
 ##G3/4
 
+### The G3/4 Water Flow
 Datasheet says : Pulse frequency (Hz) in Horizontal Test= 5.5Q,  if the output frequency is 48, then the water flow: 48/5.5= 8.72(L/min)
 
 F [ticks/s] = 5.5 Q [l/min]
