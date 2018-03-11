@@ -10,3 +10,10 @@ In your FAQ, you note that 1 Gallon [Fluid, US] = 3.7854118 Liters => so just so
 
 Once again, thank you for your assistance and time…
 > Give me some time I'll do that.
+
+My calculation is:
+`  // Calc = (NbTopsFan * 60 / 5.5);    // POW110D3B: (Pulse frequency x 60) / 5.5Q, = flow rate in L/hour 
+  Calc = 612.2 * NbTopsFan/duration;  // YF-S401: F = 98 * Q in L/min converted to L/h 
+                                      //      => 60 * tops/(98*millis/1000) = Q in L/h 
+//      => Q(in L/h) =  612.2 * tops/millis`
+
