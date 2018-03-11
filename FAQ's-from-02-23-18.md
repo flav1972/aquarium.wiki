@@ -29,9 +29,9 @@ The G1/2 Water Flow
 ### YF-S401
 doc says F (frequency) = 98 * Q (flow in L/min)
 
-             Q = F/98 = ticks / sec / 98 = 1000 * ticks / ms / 98 for flow in L/min
+Q = F/98 = ticks / sec / 98 = 1000 * ticks / ms / 98 for flow in L/min
 
-             Q = 60 * 1000 / 98 * ticks / ms = 612.2 * ticks / duration (duration in ms, Q in l/h)
+Q = 60 * 1000 / 98 * ticks / ms = 612.2 * ticks / duration (duration in ms, Q in l/h)
 
 now lets put this in gallons / hour
 
