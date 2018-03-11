@@ -35,11 +35,28 @@ doc says F (frequency) = 98 * Q (flow in L/min)
 
 now lets put this in gallons / hour
 
-1 US gallon = 3,78541 liters
+1 US gallon = 3.78541 liters
 
-So 1 liter = 1/3,78541 = 0,264 gallons
+So 1 liter = 1/3.78541 = 0.264 gallons
 
-Q in gallons / hours = 0,264 Q in liters / hour
+Q in gallons / hours = 0.264 Q in liters / hour
 
-Q = 612.2/3,78541 * ticks /duration = 161,7 * ticks / duration (in gallons / hour)
+Q = 612.2/3.78541 * ticks /duration = 161.7 * ticks / duration (in gallons / hour)
+
+### another calculation based on another datasheet
+(https://media.digikey.com/pdf/Data%20Sheets/DFRobot%20PDFs/SEN0216_Web.pdf)
+
+il says 1 liter = 5880 square waves
+for 1 gallon you need x 3.78541 more waves => 1 gallon = 22258.2 ticks
+
+if in an hour you have 22258 ticks then you make 1 gallon/hour
+
+Q = 1/22258 * ticks per hour
+in seconds
+Q = 3600/22258 * ticks per second
+Q = 3600/22258*1000 * ticks per millisecond
+Q (in gallons/hour) = 161.7 * ticks / duration (in ms)
+
+
+
 
