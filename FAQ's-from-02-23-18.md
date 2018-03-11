@@ -69,5 +69,7 @@ Q [l/hour] = 60 * 1000 / 5.5 * ticks / duration [ms]
 
 Q [gallons/hour] =  60 * 1000 / 5.5 / 3.78541 * ticks / duration [ms] = 2881.88 * ticks / duration [ms]
 
-
+# Notes
+**All this is theory. It has to be checked with testing in real conditions.**
+eg: measure real flow (measured quantity of water / duration) check the reading and do at least a [Rule of Three](https://en.wikipedia.org/wiki/Cross-multiplication#Rule_of_Three)
 
