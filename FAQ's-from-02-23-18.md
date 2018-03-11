@@ -59,8 +59,17 @@ Q (in gallons/hour) = 161.7 * ticks / duration (in ms)
 
 ##G3/4
 
-Datasheet says : Pulse frequency (Hz) in Horizontal Test= 5.5Q,
+Datasheet says : Pulse frequency (Hz) in Horizontal Test= 5.5Q,  if the output frequency is 48, then the water flow: 48/5.5= 8.72(L/min)
+
 F [ticks/s] = 5.5 Q [l/min]
+
 Q [l/min] = F[ticks/s] / 5.5
+
+Q [l/min] = ticks / duration [s] / 5.5 = ticks / (duration [ms] / 1000) / 5.5 = 1000 / 5.5 * ticks / duration [ms]
+
+Q [l/hour] = 60 * 1000 / 5.5 * ticks / duration [ms]
+
+Q [gallons/hour] =  60 * 1000 / 5.5 / 3.78541 * ticks / duration [ms] = 2881.88 * ticks / duration [ms]
+
 
 
