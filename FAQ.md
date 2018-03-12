@@ -5,8 +5,8 @@ Here is some tech documentation about the sensors I used:
 * https://www.seeedstudio.com/G1%26amp%3B2%26quot%3B-Water-Flow-Sensor-p-635.html
 * http://wiki.seeed.cc/G3-4_Water_Flow_sensor/ (same as yours)
 * (my version) http://wiki.seeed.cc/G1-8_Water_Flow_Sensor/ => this doc is wrong : correct datasheets are:
-** https://www.dfrobot.com/wiki/index.php/Water_Flow_Sensor_-_1/8%22_SKU:_SEN0216 or 
-** https://www.indo-ware.com/produk-3840-high-precision-water-flow-sensor--yfs401.html
+ https://www.dfrobot.com/wiki/index.php/Water_Flow_Sensor_-_1/8%22_SKU:_SEN0216 or 
+ https://www.indo-ware.com/produk-3840-high-precision-water-flow-sensor--yfs401.html or https://www.elecrow.com/g14-water-flow-sensor-p-789.html
 
 Also 1 Gallon [Fluid, US] = 3.7854118 Liters => so just some mathematics to do and change 612.2 in the file:  https://github.com/flav1972/aquarium/blob/master/flow.ino
 
