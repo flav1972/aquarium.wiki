@@ -26,9 +26,9 @@ My calculation is:
 ### YF-S401
 doc says F (frequency) = 98 * Q (flow in L/min)
 
-Q = F/98 = ticks / sec / 98 = 1000 * ticks / ms / 98 for flow in L/min
+Q = F/98 = pulses/ sec / 98 = 1000 * pulses/ ms / 98 for flow in L/min
 
-Q = 60 * 1000 / 98 * ticks / ms = 612.2 * ticks / duration (duration in ms, Q in l/h)
+Q = 60 * 1000 / 98 * pulses/ ms = 612.2 * pulses / duration (duration in ms, Q in l/h)
 
 now lets put this in gallons / hour
 
@@ -38,36 +38,36 @@ So 1 liter = 1/3.78541 = 0.264 gallons
 
 Q in gallons / hours = 0.264 Q in liters / hour
 
-Q = 612.2/3.78541 * ticks /duration = 161.7 * ticks / duration (in gallons / hour)
+Q = 612.2/3.78541 * pulses /duration = 161.7 * pulses / duration (in gallons / hour)
 
 ### another calculation based on another datasheet
 (https://media.digikey.com/pdf/Data%20Sheets/DFRobot%20PDFs/SEN0216_Web.pdf)
 
 il says 1 liter = 5880 square waves
-for 1 gallon you need x 3.78541 more waves => 1 gallon = 22258.2 ticks
+for 1 gallon you need x 3.78541 more waves => 1 gallon = 22258.2 pulses
 
-if in an hour you have 22258 ticks then you make 1 gallon/hour
+if in an hour you have 22258 pulses then you make 1 gallon/hour
 
-Q = 1/22258 * ticks per hour
+Q = 1/22258 * pulses per hour
 in seconds
-Q = 3600/22258 * ticks per second
-Q = 3600/22258*1000 * ticks per millisecond
-Q (in gallons/hour) = 161.7 * ticks / duration (in ms)
+Q = 3600/22258 * pulses per second
+Q = 3600/22258*1000 * pulses per millisecond
+Q (in gallons/hour) = 161.7 * pulses/ duration (in ms)
 
 ##G3/4
 
 ### The G3/4 Water Flow
 Datasheet says : Pulse frequency (Hz) in Horizontal Test= 5.5Q,  if the output frequency is 48, then the water flow: 48/5.5= 8.72(L/min)
 
-F [ticks/s] = 5.5 Q [l/min]
+F [pulses/s] = 5.5 Q [l/min]
 
-Q [l/min] = F[ticks/s] / 5.5
+Q [l/min] = F[pulses/s] / 5.5
 
-Q [l/min] = ticks / duration [s] / 5.5 = ticks / (duration [ms] / 1000) / 5.5 = 1000 / 5.5 * ticks / duration [ms]
+Q [l/min] = pulses / duration [s] / 5.5 = pulses / (duration [ms] / 1000) / 5.5 = 1000 / 5.5 * pulses / duration [ms]
 
-Q [l/hour] = 60 * 1000 / 5.5 * ticks / duration [ms]
+Q [l/hour] = 60 * 1000 / 5.5 * pulses / duration [ms]
 
-Q [gallons/hour] =  60 * 1000 / 5.5 / 3.78541 * ticks / duration [ms] = 2881.88 * ticks / duration [ms]
+Q [gallons/hour] =  60 * 1000 / 5.5 / 3.78541 * pulses / duration [ms] = 2881.88 * pulses / duration [ms]
 
 # Notes
 **All this is theory. It has to be checked with testing in real conditions.**
