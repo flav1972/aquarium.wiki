@@ -21,7 +21,7 @@ My calculation is:
 //      => Q(in L/h) =  612.2 * tops/millis`
 
 
-## The G1/8 Water Flow
+## The G1/4 Water Flow
 
 ### YF-S401
 doc says F (frequency) = 98 * Q (flow in L/min)
